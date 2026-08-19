@@ -1,0 +1,31 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "sample",
+      "dependencies": {
+        "left-pad": "^1.3.0",
+        "is-odd": "~3.0.0",
+        "chalk": "^5.0.0",
+      },
+      "devDependencies": {
+        "@types/bun": "^1.3.14",
+        "ghost-pkg": "^2.0.0",
+      },
+    },
+  },
+  "packages": {
+    // Versions here are made up for the tests: chalk is behind its range,
+    // is-odd is ahead of its range, and ghost-pkg is missing entirely.
+    "@types/bun": ["@types/bun@1.3.14", "", { "dependencies": { "bun-types": "1.3.14" } }, "sha512-fixture"],
+
+    "bun-types": ["bun-types@1.3.14", "", { "dependencies": { "@types/node": "*" } }, "sha512-fixture"],
+
+    "chalk": ["chalk@4.1.2", "", {}, "sha512-fixture"],
+
+    "is-odd": ["is-odd@3.1.0", "", {}, "sha512-fixture"],
+
+    "left-pad": ["left-pad@1.3.0", "", {}, "sha512-fixture"],
+  }
+}

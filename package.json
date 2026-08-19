@@ -1,0 +1,17 @@
+{
+  "name": "bun-cli",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "repo": "src/cli.ts"
+  },
+  "scripts": {
+    "dev": "bun --watch src/cli.ts",
+    "start": "bun src/cli.ts",
+    "test": "bun test",
+    "build": "bun build --compile src/cli.ts --outfile dist/repo"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14"
+  }
+}
